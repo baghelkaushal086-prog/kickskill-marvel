@@ -1,3 +1,7 @@
+LIVE WORKING LINK:
+kickskill.sideops.in
+
+
 # KickSkill ⚡ Marvel Cinematic Edition
 ### *CROSSOVER HACKATHON 2026 — "Where Fandom Meets Innovation"*
 
